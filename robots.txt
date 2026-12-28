@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ramandeepsingh.me/sitemap.xml
